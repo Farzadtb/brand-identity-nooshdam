@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Nooshdam brand guidelines</title>
+<link rel="stylesheet" href="../website/brand.css">
+<style>
+@page{size:1000px 750px;margin:0}
+*{box-sizing:border-box;margin:0}
+body{font:400 19px/1.45 var(--font);color:var(--plum);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.p{width:1000px;height:750px;position:relative;overflow:hidden;break-after:page;padding:56px 60px;background:#fff}
+h1{font-size:52px;line-height:1.02;letter-spacing:-.035em;font-weight:700;max-width:15ch;text-wrap:balance}
+h2{font-size:21px;font-weight:700;line-height:1.25;margin-bottom:6px}
+.dark{background:var(--plum);color:#fff}
+.big{font-size:23px}.big h2{font-size:28px;letter-spacing:-.015em;margin-bottom:10px}
+.note{position:absolute;left:60px;bottom:34px;font-size:15px}
+.cols{display:grid;gap:36px}
+.fa{font-family:var(--font-fa)}
+.cover svg{position:absolute;right:-70px;bottom:-60px;width:700px}
+.cover img{width:300px;display:block}
+.swatch{padding:18px 20px;display:flex;flex-direction:column;justify-content:flex-end}
+.swatch b{font-size:22px}
+.pack{position:relative;height:400px;padding:22px;display:flex;flex-direction:column;overflow:hidden}
+.pack img{width:120px}.pack svg{position:absolute;left:-6%;width:112%;top:88px}
+.pack b{margin-top:auto;font-size:25px;line-height:1.05;letter-spacing:-.02em;position:relative}
+.pack span{font-size:14px;margin-top:8px}
+td,th{text-align:left;padding:13px 20px 13px 0;border-bottom:1px solid #d9cfda;vertical-align:top;font-weight:400}
+th{font-weight:700}
+table{border-collapse:collapse;width:100%}
+.shot{position:absolute;box-shadow:0 18px 50px #1b081a55}
+</style></head><body>
+
+<section class="p dark cover"><img src="../logo/logo-light.svg" alt="Nooshdam">
+<h1 style="margin-top:56px;font-size:60px">Brand identity for a Persian herbal tea</h1>
+<svg viewBox="0 0 400 330"><path d="M40 90V150a160 160 0 0 0 320 0V90" fill="none" stroke="#fff" stroke-width="52"/><circle cx="200" cy="86" r="44" fill="#d9e48a"/></svg>
+<p class="note">Self-initiated sample project.<br>Nooshdam is a fictional brand.</p></section>
+
+<section class="p"><h1>The pot that ends the day</h1>
+<div class="cols big" style="grid-template-columns:1fr 1fr;margin-top:52px;gap:44px 48px">
+<div><h2>For whom</h2><p>People in European cities who like tea in the evening but not caffeine, and who buy food for its story as well as its taste.</p></div>
+<div><h2>Against what</h2><p>Supermarket herbal tea that talks like medicine, and gift tins that turn Persia into a fairy tale.</p></div>
+<div><h2>Promise</h2><p>Ten quiet minutes. The lid goes on, the pot steeps, the working day is over.</p></div>
+<div><h2>Reason to believe</h2><p>Three short recipes from Persian kitchens, with every ingredient named on the front.</p></div></div>
+<p class="note">The audience is an assumption. With a real client, interviews and sales data would test it first.</p></section>
+
+<section class="p" style="background:var(--verbena)"><h1>A letter that is already a cup</h1>
+<div style="display:flex;align-items:center;gap:56px;margin-top:40px;height:270px">
+<span class="fa" style="font-size:230px;line-height:1;width:230px;text-align:center;margin-top:-60px" lang="fa">ن</span>
+<svg width="60" viewBox="0 0 60 20"><path d="M0 10H54M44 1l10 9-10 9" fill="none" stroke="#3a1736" stroke-width="3"/></svg>
+<img src="../logo/symbol-plum.svg" width="250" alt="Symbol"></div>
+<div class="cols" style="grid-template-columns:1fr 1fr;margin-top:22px"><p>The name starts with the Persian letter noon: a bowl with one dot. The symbol keeps both. The dot is the ingredient, and it changes colour with the blend.</p>
+<div><img src="../logo/logo-plum.svg" width="380" alt="Nooshdam"><p style="margin-top:16px">The Latin letters use the same curve. Smallest width: 100 px on screen, 25 mm in print.</p></div></div></section>
+
+<section class="p" style="padding:0"><div style="display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:250px 170px;height:420px">
+<div class="swatch dark" style="grid-row:span 2"><h1 style="margin-bottom:auto;padding:38px 0 0 40px">Dark evening, bright cup</h1><b style="padding-left:40px">Plum</b><span style="padding:0 0 20px 40px">#3A1736, for text and large areas</span></div>
+<div class="swatch" style="background:var(--verbena)"><b>Verbena</b>#D9E48A</div><div class="swatch" style="background:var(--saffron)"><b>Saffron</b>#F3AB2C</div>
+<div class="swatch" style="background:var(--mint)"><b>Mint</b>#A9D8C4</div><div class="swatch" style="background:var(--rose)"><b>Rose</b>#F2A7B5</div></div>
+<div class="cols" style="grid-template-columns:1fr 1fr;padding:34px 60px">
+<div><p style="font-size:62px;font-weight:700;letter-spacing:-.035em;line-height:1">Figtree</p><p style="margin-top:12px">Bold for headlines, regular for text. Free under the Open Font License.</p></div>
+<div><p class="fa" style="font-size:52px;font-weight:700;line-height:1.2" lang="fa" dir="rtl">وزیرمتن</p><p style="margin-top:12px">Vazirmatn sets every Persian word. Same licence.</p></div></div>
+<p class="note">Text is always plum, or white and verbena on plum. All pairs pass WCAG AA; the lowest is 7.9 to 1.</p></section>
+
+<section class="p" style="background:var(--steam)"><h1 style="max-width:none">One cup, three blends</h1>
+<div class="cols" style="grid-template-columns:repeat(3,1fr);margin-top:36px;gap:28px">
+<div class="pack" style="background:var(--verbena)"><img src="../logo/wordmark-plum.svg" alt=""><svg viewBox="0 0 200 130"><path d="M30 20V50a70 70 0 0 0 140 0V20" fill="none" stroke="#3a1736" stroke-width="22"/><circle cx="100" cy="24" r="19" fill="#f2a7b5"/></svg><b>Verbena<br>and rose</b><span>Caffeine-free, 80 g</span></div>
+<div class="pack" style="background:var(--mint)"><img src="../logo/wordmark-plum.svg" alt=""><svg viewBox="0 0 200 130"><path d="M30 20V50a70 70 0 0 0 140 0V20" fill="none" stroke="#3a1736" stroke-width="22"/><circle cx="100" cy="24" r="19" fill="#3a1736"/></svg><b>Dried lime<br>and mint</b><span>Caffeine-free, 80 g</span></div>
+<div class="pack" style="background:var(--saffron)"><img src="../logo/wordmark-plum.svg" alt=""><svg viewBox="0 0 200 130"><path d="M30 20V50a70 70 0 0 0 140 0V20" fill="none" stroke="#3a1736" stroke-width="22"/><circle cx="100" cy="24" r="19" fill="#fff"/></svg><b>Saffron<br>and cinnamon</b><span>Caffeine-free, 80 g</span></div></div>
+<p style="margin-top:24px;max-width:62ch">A new blend needs only a field colour and a dot. The cup, the wordmark and the position of the name never move.</p></section>
+
+<section class="p"><h1>Say what is in the pot</h1>
+<table style="margin-top:34px"><tr><th style="width:24%">Situation</th><th>We write</th><th>We do not write</th></tr>
+<tr><td>Front of pack</td><td>Verbena and rose</td><td>Oriental Dream Garden</td></tr>
+<tr><td>Effect</td><td>Caffeine-free, for the evening</td><td>Helps you sleep, calms the nerves</td></tr>
+<tr><td>Origin</td><td>Dried lime is called limoo amani in Persian</td><td>An ancient secret of the East</td></tr>
+<tr><td>Instructions</td><td>Lid on, ten minutes</td><td>Indulge in a moment of pure bliss</td></tr></table>
+<p class="note" style="max-width:80ch">In the EU, health claims on food are restricted (Regulation 1924/2006), so the brand talks about taste and time, not about sleep or stress.</p></section>
+
+<section class="p" style="background:var(--rose)"><h1 style="max-width:9ch">The page answers the search</h1>
+<p style="max-width:19ch;margin-top:20px">One topic per page: the title, headings and questions all serve “caffeine-free Persian herbal tea”. Search volume has not been measured.</p>
+<img class="shot" src="../images/website-desktop.png" style="width:640px;right:-90px;top:70px" alt=""><img class="shot" src="../images/website-phone.png" style="width:190px;left:278px;bottom:-90px" alt=""></section>
+</body></html>
